@@ -1,12 +1,12 @@
 # Citizen Complaint System
 
-A desktop application where citizens file complaints about public services (roads, water, electricity), officers handle them, and admins oversee everything. Built for PROG211 Object-Oriented Programming 1 at Limkokwing University of Creative Technology, Sierra Leone (Semester 3, September 2026 to February 2027).
+A desktop application where citizens file complaints about public services (roads, water, electricity), officers handle them, and admins oversee everything. Built for PROG211 Object-Oriented Programming 1 at Limkokwing University of Creative Technology, Sierra Leone.
 
 >
 Stack: Python 3 (OOP) + PyQt6 (GUI) + PostgreSQL (psycopg2)
 
-Team: [Member 1 name], [Member 2 name], [Member 3 name]
-Lecturers added as collaborators: [Amandus Benjamin Coker], [Sheik Umar Kanu]
+Team: Symon James
+ collaborators: MR laggah
 
 ---
 
